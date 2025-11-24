@@ -1,0 +1,8 @@
+file,digit_index,pred,confidence,topk_classes,topk_probs,snr_db,saved_preprocessed,sequence
+image3.png,1,1,1.0,1;7;2,1.0000;0.0000;0.0000,,results\data\preprocessed\image3\digit1.png,1645832
+image3.png,2,6,0.9760233759880066,6;5;8,0.9760;0.0240;0.0000,,results\data\preprocessed\image3\digit2.png,1645832
+image3.png,3,4,0.9999922513961792,4;9;7,1.0000;0.0000;0.0000,,results\data\preprocessed\image3\digit3.png,1645832
+image3.png,4,5,1.0,5;9;3,1.0000;0.0000;0.0000,,results\data\preprocessed\image3\digit4.png,1645832
+image3.png,5,8,1.0,8;2;3,1.0000;0.0000;0.0000,,results\data\preprocessed\image3\digit5.png,1645832
+image3.png,6,3,1.0,3;2;9,1.0000;0.0000;0.0000,,results\data\preprocessed\image3\digit6.png,1645832
+image3.png,7,2,1.0,2;7;1,1.0000;0.0000;0.0000,,results\data\preprocessed\image3\digit7.png,1645832

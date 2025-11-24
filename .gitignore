@@ -1,0 +1,38 @@
+# Python кэш и байткод
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Виртуальное окружение
+venv/
+
+# IDE/редакторы
+.vscode/
+.idea/
+
+# ОС-специфичные файлы
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Тесты/покрытие
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Крупные и промежуточные результаты (сохраняем только итоговые CSV/изображения)
+results/models/
+results/plots/
+results/data/preprocessed/
+results/data/preprocessed/**
+
+# ВАЖНО: CSV и небольшие файлы результатов в results/ НЕ игнорируются
+# (например rows_inference_*.csv), чтобы их можно было показать в отчёте.

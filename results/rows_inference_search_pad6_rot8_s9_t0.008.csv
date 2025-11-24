@@ -1,0 +1,4 @@
+file,digit_index,pred,confidence,topk_classes,topk_probs,snr_db,saved_preprocessed,sequence
+image2.jpg,1,1,1.0,1;2;7,1.0000;0.0000;0.0000,,results\data\preprocessed\image2\digit1.png,123
+image2.jpg,2,2,0.9449113011360168,2;3;8,0.9449;0.0452;0.0081,,results\data\preprocessed\image2\digit2.png,123
+image2.jpg,3,3,0.572357177734375,3;8;5,0.5724;0.4095;0.0081,,results\data\preprocessed\image2\digit3.png,123
